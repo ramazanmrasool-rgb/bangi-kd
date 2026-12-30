@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bangi Kurdistan</string>
+    <string name="title_activity_main">Bangi Kurdistan</string>
+    <string name="package_name">com.bargaray.damenbangi</string>
+    <string name="custom_url_scheme">com.bargaray.damenbangi</string>
+</resources>
